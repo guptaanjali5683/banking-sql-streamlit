@@ -1,0 +1,28 @@
+# 1. Secrets & Environment Variables (NEVER push credentials to GitHub)
+.env
+*.env.local
+
+# 2. Raw & Processed Datasets (Keep Kaggle CSVs local)
+data/raw/*.csv
+data/processed/*.csv
+*.xlsx
+!order_of_execution.xlsx
+
+# 3. Python Virtual Environments & Bytecode
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 4. Logs & Temporary Files
+*.log
+*.tmp
+*.bak
+
+# 5. IDE & OS System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
