@@ -1,0 +1,19 @@
+# ============================================================================
+# File:         requirements.txt
+# Project:      Banking System — Python-Driven UI for Advanced SQL Operations
+# Stack:        MySQL 8.0+ & Streamlit
+# Contributor:  Anjali Gupta
+# Created Date: 2026-12-27
+# Description:  Python package dependencies required for database connectivity,
+#               data manipulation, environment loading, and the Streamlit UI.
+#
+# Prerequisites:
+#   1. Python 3.10+ installed and virtual environment activated (optional).
+#   2. Install packages via: pip install -r requirements.txt
+# ============================================================================
+
+streamlit
+mysql-connector-python
+pandas
+sqlalchemy
+python-dotenv

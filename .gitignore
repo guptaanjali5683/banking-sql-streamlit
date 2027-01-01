@@ -1,12 +1,11 @@
-# 1. Secrets & Environment Variables (NEVER push credentials to GitHub)
+# 1. Secrets & Environment Variables (NEVER push passwords to GitHub)
 .env
 *.env.local
 
-# 2. Raw & Processed Datasets (Keep Kaggle CSVs local)
+# 2. Raw & Processed Datasets + Local Trackers
 data/raw/*.csv
 data/processed/*.csv
 *.xlsx
-!order_of_execution.xlsx
 
 # 3. Python Virtual Environments & Bytecode
 venv/
